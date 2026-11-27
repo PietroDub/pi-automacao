@@ -32,4 +32,4 @@ O arquivo `init.sql` roda automaticamente na primeira inicialização do volume 
 
 ## CI no GitHub
 
-O workflow `.github/workflows/ci.yml` roda em `push` para `main` ou `master` e somente constrói a imagem Docker. Ele não publica imagem e não envia código para nenhum lugar. Para ativá-lo, adicione esta pasta a um repositório GitHub por conta própria.
+O workflow `.github/workflows/ci.yml` roda em cada `push` para `main` ou `master` e somente constrói a imagem Docker. Ele não publica a imagem.
