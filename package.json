@@ -1,0 +1,12 @@
+{
+  "name": "pi-automacao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemplo simples de Docker Compose com PostgreSQL",
+  "scripts": {
+    "start": "node init.js"
+  },
+  "dependencies": {
+    "pg": "^8"
+  }
+}
